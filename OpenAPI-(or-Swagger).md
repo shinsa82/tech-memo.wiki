@@ -8,6 +8,7 @@
   - 内部的には Flask, tornado, asyncio などの上で動いている。
   - Swagger Codegen で `-l python-flask` とするとこれが使われる。
 - FastAPI (Python): connexion とは逆のアプローチで、Python の型ヒントから OpenAPI の I/F を実装してくれる。スペックなども自動生成。
+  - https://fastapi.tiangolo.com/ja/
 
 ## 参考文献
 
