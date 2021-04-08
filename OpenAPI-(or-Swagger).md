@@ -13,5 +13,6 @@
 ## 参考文献
 
 - https://future-architect.github.io/articles/20191008/
+- Welcome to Connexion’s documentation!: https://connexion.readthedocs.io/en/latest/index.html
 - Connexion Example REST Service: https://github.com/hjacobs/connexion-example
 - Connexion Example REST Service with Redis Store: https://github.com/hjacobs/connexion-example-redis-kubernetes
