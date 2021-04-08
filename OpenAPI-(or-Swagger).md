@@ -1,0 +1,9 @@
+# OpenAPI のモックサーバ・テスト
+
+以下、Spec というのは OpenAPI Spec ファイルのこと。
+
+- Prism (Node.js): Spec に従ってレスポンスをランダム生成してくれる。自前の実装と結合することはできない？Docker イメージあり。
+- Dredd (?): スペックにしたがってサーバへリクエストを送り、返答をテストしてくれる。
+- connexion (Python): Spec に従ってモックサーバを動かしてくれる。実装と結合でき、未実装の部分はスペックの example セクションで指定されたものが返る。
+  - 内部的には Flask, tornado, asyncio などの上で動いている。
+  - Swagger Codegen で `-l python-flask` とするとこれが使われる。
