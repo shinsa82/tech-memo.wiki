@@ -7,3 +7,7 @@
 - connexion (Python): Spec に従ってモックサーバを動かしてくれる。実装と結合でき、未実装の部分はスペックの example セクションで指定されたものが返る。
   - 内部的には Flask, tornado, asyncio などの上で動いている。
   - Swagger Codegen で `-l python-flask` とするとこれが使われる。
+
+## 参考文献
+
+- https://future-architect.github.io/articles/20191008/
