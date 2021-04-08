@@ -7,6 +7,7 @@
 - connexion (Python): Spec に従ってモックサーバを動かしてくれる。実装と結合でき、未実装の部分はスペックの example セクションで指定されたものが返る。
   - 内部的には Flask, tornado, asyncio などの上で動いている。
   - Swagger Codegen で `-l python-flask` とするとこれが使われる。
+- FastAPI (Python): connexion とは逆のアプローチで、Python の型ヒントから OpenAPI の I/F を実装してくれる。スペックなども自動生成。
 
 ## 参考文献
 
