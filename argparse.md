@@ -16,6 +16,8 @@
 
 # `add_argument()` の引数による振る舞いの違い
 
+特に、`action` と `nargs` による違いを調査。
+
 ## 位置引数
 
 `prog foo bar` のようなパターン
