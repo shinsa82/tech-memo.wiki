@@ -5,5 +5,5 @@ Sum pages or part of pages are written in Japanese.
 
 # Topics
 
-- [OpenAPI or Swagger](OpenAPI (or Swagger))
+- [OpenAPI or Swagger](OpenAPI-(or-Swagger))
 - [Python](Python)
