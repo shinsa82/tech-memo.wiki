@@ -7,4 +7,5 @@ Sum pages or part of pages are written in Japanese.
 
 - [OpenAPI (or Swagger)](OpenAPI-(or-Swagger))
 - [OpenShift (K8s)](OpenShift-(K8s))
+- [テスト・型チェック](テスト・型チェック)
 - [Python](Python)
