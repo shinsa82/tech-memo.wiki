@@ -2,7 +2,7 @@
 
 ## 処理系セットアップ
 
-- macOS なら anyenv/pyenv をインストール、
+- macOS なら anyenv/pyenv を (git から) インストール、
   ```shell
   pyenv install --list
   ```
@@ -21,7 +21,8 @@
 
   で処理系を固定。
 
-- 仮想環境の管理は `pipenv` が優秀。`Pipfile` を作るかない状態から `pipenv --python <version> && pipenv install` で。
+- 仮想環境の管理は `pipenv` が優秀。Homebrew でも入るが非推奨。推奨は `pipx` でのインストール。おそらくこれは git のソースからインストールしている。
+- `Pipfile` を作るかない状態から `pipenv --python <version> && pipenv install` で。
   環境変数を設定すると仮想環境をカレントディレクトリの下に作ることもできる。開発用のライブラリは `--dev` オプションを指定。
   あとは `pipenv run <command>...` と `pipenv shell` を覚えておく。
 - 依存関係は `requirements.txt` に記載するアプローチがあったが、古くなってきた。
