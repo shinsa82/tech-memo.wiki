@@ -1,0 +1,46 @@
+# 【備忘録】Python の環境設定
+
+## 処理系セットアップ
+
+- macOS なら anyenv/pyenv をインストール、
+  ```shell
+  pyenv install --list
+  ```
+
+  でバージョンを一覧して
+
+  ```shell
+  pyenv install <version>
+  ```
+
+  でインストール。
+
+  ```shell
+  pyenv local <version>
+  ```
+
+  で処理系を固定。
+
+- 仮想環境の管理は `pipenv` が優秀。`Pipfile` を作るかない状態から `pipenv --python <version> && pipenv install` で。
+  環境変数を設定すると仮想環境をカレントディレクトリの下に作ることもできる。開発用のライブラリは `--dev` オプションを指定。
+  あとは `pipenv run <command>...` と `pipenv shell` を覚えておく。
+- 依存関係は `requirements.txt` に記載するアプローチがあったが、古くなってきた。
+
+## Development
+
+- use `setuptools` to project management. Write `setup.py` and `setup.cfg` to customize.
+- Modern approach uses `myproject.toml` for project management.
+
+## Editor
+
+- Use VS Code and install Pylance.
+
+## Linting 
+
+- Install `autopep8` and `isort` for code formatting. `black` and `yapf` are their alternatives.
+
+## Test
+
+- Use `mypy` to typecheck codes.
+- Use `pytest` (or equivalent `py.test) to test.
+- Use `Hypothesis` (and my tool `PyChceck`!) for property-based testing. 
