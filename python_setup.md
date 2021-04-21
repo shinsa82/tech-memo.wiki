@@ -28,7 +28,8 @@
 
 ## Development
 
-- use `setuptools` to project management. Write `setup.py` and `setup.cfg` to customize.
+- Use `setuptools` to project management. Write `setup.py` and `setup.cfg` to customize.
+  - Write project's dependency in `setup.cfg`.
 - Modern approach uses `myproject.toml` for project management.
 
 ## Editor
