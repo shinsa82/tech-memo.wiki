@@ -36,6 +36,7 @@
 ## Editor
 
 - Use VS Code and install Pylance.
+- Specify Python interpreter location to use. pyenv-virtualenv だとそのあたり追加の設定が面倒。pipenv でプロジェクトディレクトリに入れるのがいいと思う。
 
 ## Linting 
 
